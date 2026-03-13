@@ -1,12 +1,16 @@
 # Project Architecture
 
-This repository supports two parallel workstreams.
+## Main Areas
+- `checkpoints/`
+- `prompts/`
+- `whitepaper/`
+- `implementation/`
+- `scripts/`
+- `docs/`
+- `.devcontainer/`
 
-## Whitepaper
-Conceptual description of the Engineering Operating Model.
-
-## Implementation Blueprint
-Operational architecture derived from the model.
-
-## Checkpoints
-Frozen conceptual baselines used by both workstreams.
+## Recommended Flow
+1. Read the checkpoint
+2. Start either the whitepaper or implementation workstream
+3. Use templates before creating new file structures
+4. Use scripts only to accelerate repetitive tasks

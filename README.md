@@ -1,32 +1,28 @@
-# Engineering Operating Model
+# Engineering Operating Model Workspace (v4)
 
-A structured framework for designing and governing large-scale engineering organizations.
+Starter kit for two parallel workstreams:
 
-This repository contains:
+1. **Whitepaper**
+2. **Implementation Blueprint**
 
-- the Engineering Operating Model baseline
-- a whitepaper describing the model
-- an implementation blueprint
-- supporting templates and scripts
+This workspace includes:
+- baseline checkpoint
+- prompts
+- whitepaper structure
+- implementation structure
+- templates
+- diagram templates
+- service catalog metadata templates
+- scripts folder
+- devcontainer
+- contribution and license files
+- project architecture and roadmap
 
-## Repository Structure
+## Start here
 
-| Directory | Purpose |
-|----------|---------|
-checkpoints | conceptual baselines |
-whitepaper | conceptual documentation |
-implementation | architecture blueprint |
-docs | repository documentation |
-scripts | helper utilities |
-
-## Getting Started
-
-1. Read the baseline model:
-
-checkpoints/engineering-operating-model-baseline-v1.md
-
-2. Review the repository architecture:
-
-docs/project-architecture.md
-
-3. Start either the **whitepaper** or the **implementation blueprint**.
+1. Read `docs/usage-guide-dummy.md`
+2. Review `checkpoints/engineering-operating-model-baseline-v1.md`
+3. Review `docs/project-architecture.md`
+4. Use the prompt files in `prompts/`
+5. Write the whitepaper under `whitepaper/`
+6. Develop implementation artifacts under `implementation/`

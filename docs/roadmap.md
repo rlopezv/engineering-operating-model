@@ -1,11 +1,22 @@
 # Roadmap
 
 ## v1
-- baseline model
-- whitepaper structure
-- implementation blueprint structure
+- Baseline checkpoint
+- Whitepaper structure
+- Implementation structure
+- Prompts
+- Templates
+- Devcontainer
+- Starter scripts
 
 ## v2
-- full whitepaper draft
-- repository blueprints
-- service catalog model
+- Complete whitepaper draft
+- Complete implementation blueprint
+- Service catalog metadata model
+- Repository blueprints
+
+## v3
+- Reference implementation examples
+- Governance automation scripts
+- Diagram generation helpers
+- Extended catalog integration

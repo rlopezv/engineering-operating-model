@@ -1,0 +1,11 @@
+kind: service
+name: example-service
+solution: example-solution
+domain: implementation
+capability: software-service
+owner: example-team
+repo: org/example-service
+docs: docs/overview.md
+runbook: operations/runbooks/example.md
+depends_on: []
+exposes: []
